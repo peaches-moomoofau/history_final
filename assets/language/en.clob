@@ -1,0 +1,52 @@
+$(home.introduction)$
+<span class="text-paragraph" style="color: var(--color-secondary); display: flex; flex-direction: column; align-items: center;">
+Students of A.P. European History, Rufus needs you! That's right, you!
+<img class="image-paragraph" style="margin: 1em; float: center;" src="assets/image/background/rufus.png">
+<br>
+Rufus needs YOU, to travel back in time with him and finish
+Mr. Smith's final project, for good...
+<br>
+<br>
+With the brand new patented technology called WEB&hyphen;DEVELOPMENT 3000,
+Rufus has encapsulated time travel into a few neat buttons
+for you to click to your heart's desires!
+<br>
+<br>
+Preferably travel right now, or feel free to do it whenever I guess...
+</span>
+$(footer)$
+Copyright (c) 2026 Patrick & Matteo
+<br>
+<br>
+Patrick here, typically sites include extra crap in the footer but
+I just wanted to leave the liscensing. I have liscensed this under
+MIT so fellow Paso Robles High School students feel free to reuse
+this project, and distribute freely!
+<br>
+<br>
+Writing: Matteo
+<br>
+Web-dev / Programming: Patrick
+$(figure.machiavelli.introduction)$
+<span style="font-family: Playwrite GB J;">Niccolò di Bernardo dei Machiavelli</span>
+<br>
+<span style="font-family: Roboto Mono; font-size: 0.8em">
+&OpenCurlyDoubleQuote;Everyone sees what you appear to be, 
+few experience what you really are&period;&CloseCurlyDoubleQuote;
+</span>
+<br>
+&mdash; The Prince &mdash;
+$(figure.louis_xiv.introduction)$
+<span style="font-family: Bonheur Royale; font-size: 1.5em;">Louis-Dieudonné - King Louis XIV</span>
+<br> 
+<span style="font-family: Roboto Mono; font-size: 0.8em">
+The King of France from May 14, 1643 until his death in 1715, 
+he was a prominent symbol for the Age of Absolutism in Europe, 
+he called himself The Sun King, he reigned for over 72 years...
+</span>
+<br>
+$(empty_token_lol)$
+$(comment)$
+PAT: weird dumb hack for resetting color within span?
+WHY DOES THIS HAPENNNNNNNNNNNNNNNNN
+$(end_of_file)$

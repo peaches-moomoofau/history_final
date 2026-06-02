@@ -1,0 +1,24 @@
+{
+    "project.title": "AP Euro Excellent Adventure",
+    "project.site_title": "EXCELLENT ADVENTURE",
+    "project.class_name": "A.P. Euro",
+    "project.title_and": "and",
+    "project.title_excellent": "Excellent",
+    "project.title_adventure": "Adventure",
+
+    "navigation.home": "Home",
+    "navigation.figures": "Figures",
+    "navigation.about_us": "About Us",
+
+    "page.figures.tip": "Click on the figures to time travel with Rufus!",
+    "page.figures.period": "PERIOD {}",
+
+    "figure.machiavelli.birth_date": "May, 3rd of 1469",
+    "figure.machiavelli.death_date": "June, 21st of 1527",
+    "figure.machiavelli.death_reason": "Unknown stomach disease (c. 1525)",
+    "figure.machiavelli.mother": "Mother - Jane Doe Machiavelli",
+    "figure.machiavelli.father": "Father - Bernardo di Niccolò Machiavelli",
+    
+    "source.machiavelli.background": "Wikipedia - Facts & Background Information",
+    "source.machiavelli.the_prince": "goodreads - Excerpts from The Prince"
+}

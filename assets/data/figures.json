@@ -1,0 +1,112 @@
+[
+    {
+        "name": {
+            "first": "Niccolò",
+            "middle": "di Bernardo dei",
+            "last": "Machiavelli",
+            "full": "Niccolò di Bernardo dei Machiavelli"
+        },
+        "theme": {
+            "root_properties": {
+                "--color-primary": "rgba(150, 25, 50, 1)",
+                "--color-secondary": "rgba(255, 255, 255, 1)",
+                "--color-tertiary": "rgba(180, 45, 80, 1)",
+                "--color-outline": "rgba(0, 0, 0, 1)",
+                "--color-button": "rgba(235, 235, 235, 1)",
+                "--color-button-hover": "rgba(255, 255, 255, 1)",
+                "--color-button-active": "rgba(225, 225, 225, 1)"
+            }
+        },
+        "head_bust": {
+            "url": "assets/image/head_bust/machiavelli.png",
+            "view": "cover",
+            "width": "110px",
+            "height": "150px"
+        },
+        "background_urls": [
+            "url(\"assets/image/background/italian_renaissance.png\")",
+            "url(\"assets/image/background/machiavelli_book.png\")"
+        ],
+        "introduction": "figure.machiavelli.introduction",
+        "information": [],
+        "lifespan": {
+            "birth": {
+                "date": "figure.machiavelli.birth_date",
+                "location": "Florence, Republic of Florence"
+            },
+            "death": {
+                "date": "figure.machiavelli.death_date",
+                "reason": "figure.machiavelli.death_reason",
+                "location": "Church of Santa Croce"
+            },
+            "guardians": [
+                "figure.machiavelli.mother",
+                "figure.machiavelli.father"
+            ]
+        },
+        "sources": [
+            {
+                "alias": "source.machiavelli.background",
+                "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
+            },
+            {
+                "alias": "source.machiavelli.the_prince",
+                "url": "https://www.goodreads.com/author/quotes/16201.Niccol_Machiavelli"
+            },
+            {
+                "alias": "source.machiavelli.head_bust",
+                "url": "https://www.bubblyliving.com/machiavelli-the-mind-behind-the-renaissances-most-provocative-thinker/"
+            },
+            {
+                "alias": "Raphael - The School of Athens",
+                "url": "none"
+            }
+        ]
+    },
+    {
+        "name": {
+            "first": "Louis-Dieudonné",
+            "middle": "King",
+            "last": "XIV",
+            "full": "Louis XIV - The Sun King"
+        },
+        "theme": {
+            "root_properties": {
+                "--color-primary": "rgba(150, 25, 50, 1)",
+                "--color-secondary": "rgba(255, 255, 255, 1)",
+                "--color-tertiary": "rgba(180, 45, 80, 1)",
+                "--color-outline": "rgba(0, 0, 0, 1)",
+                "--color-button": "rgba(235, 235, 235, 1)",
+                "--color-button-hover": "rgba(255, 255, 255, 1)",
+                "--color-button-active": "rgba(225, 225, 225, 1)"
+            }
+        },
+        "head_bust": {
+            "url": "assets/image/head_bust/louis_xiv.png",
+            "view": "cover",
+            "width": "100px",
+            "height": "140px"
+        },
+        "background_urls": [
+            "url(\"assets/image/background/palace_of_versailles.png\")"
+        ],
+        "introduction": "figure.louis_xiv.introduction",
+        "information": [],
+        "lifespan": {
+            "birth": {
+                "date": "figure.machiavelli.birth_date",
+                "location": "Florence, Republic of Florence"
+            },
+            "death": {
+                "date": "figure.machiavelli.death_date",
+                "reason": "figure.machiavelli.death_reason",
+                "location": "Church of Santa Croce"
+            },
+            "guardians": [
+                "figure.machiavelli.mother",
+                "figure.machiavelli.father"
+            ]
+        },
+        "sources": []
+    }
+]
